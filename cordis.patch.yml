@@ -1,0 +1,7 @@
+- insert:
+    - id: pi-bridge
+      name: dsh-plugin-pi-bridge
+      inject: []
+      config:
+        enableSkills: true
+        maxSkills: 30

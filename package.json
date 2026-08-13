@@ -1,0 +1,17 @@
+{
+  "name": "dsh-plugin-pi-bridge",
+  "version": "0.1.0",
+  "description": "Bridge Pi Agent's skills and configuration into DeepSeek Harness",
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "exports": { ".": { "import": "./lib/index.js", "types": "./lib/index.d.ts" } },
+  "files": ["lib", "cordis.patch.yml", "README.md"],
+  "scripts": { "build": "tsc", "prepare": "tsc", "prepublishOnly": "tsc" },
+  "keywords": ["dsh-plugin", "deepseek-harness", "pi-agent", "pi", "skills", "bridge"],
+  "author": "YYTbit",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/YYTbit/dsh-plugin-pi-bridge" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "devDependencies": { "@types/node": "^26.2.0", "typescript": "^5.7.0" }
+}
