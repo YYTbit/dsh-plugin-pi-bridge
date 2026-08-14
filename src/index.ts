@@ -12,7 +12,7 @@ import { join } from 'node:path'
 import { readFile, readdir } from 'node:fs/promises'
 
 export const name = 'pi-bridge'
-export const inject: string[] = []
+export const inject = ['systemPrompt']
 
 export interface Config {
   piHome?: string
